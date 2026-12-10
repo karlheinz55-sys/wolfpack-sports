@@ -175,12 +175,97 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:0 16px 30px}
   .block,.plan>li{break-inside:avoid;border-color:#bbb}
 }
 </style>
+<style id="theme-v2">
+:root{--deep:#0F3327;--radius:18px;--shadow:0 1px 2px rgba(16,24,20,.06),0 6px 20px rgba(16,24,20,.07)}
+body{background:color-mix(in srgb,var(--c) 6%,var(--bg));font-size:16px}
+#sheet{background:color-mix(in srgb,var(--c) 6%,var(--bg))!important}
+h1,h2,h3,.cond{letter-spacing:.005em}
+/* hero */
+.hero{background:linear-gradient(150deg,color-mix(in srgb,var(--c) 55%,var(--deep)) 0%,var(--deep) 70%);transition:background .3s}
+.hero::before{background:var(--art) no-repeat right -40px center/auto 120%;opacity:.16}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:5px;background:var(--c)}
+.hero .wrap{padding-top:18px;padding-bottom:22px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:46px;height:46px;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.hero h1{font-size:clamp(30px,7vw,44px);letter-spacing:.01em;text-transform:uppercase}
+.hero p{margin:4px 0 16px;font-size:14px;color:rgba(255,255,255,.75)}
+.search{border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.28)}
+.quick button{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.22);font-weight:500}
+/* sport tabs */
+.tabs{background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.bib{border:0;background:var(--surface-2);border-radius:999px;padding:8px 14px 8px 8px;font-size:17px;gap:8px;letter-spacing:.02em;text-transform:uppercase;color:var(--muted)}
+.bib .ic{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--c);color:var(--c-ink)}
+.bib .ic svg{width:17px;height:17px}
+.bib[aria-selected="true"]{background:var(--c);color:var(--c-ink);box-shadow:0 4px 12px color-mix(in srgb,var(--c) 45%,transparent)}
+.bib[aria-selected="true"] .ic{background:var(--c-ink);color:var(--c)}
+/* sport banner */
+.sbanner{position:relative;overflow:hidden;display:flex;align-items:center;gap:16px;border-radius:22px;padding:22px 20px;margin-bottom:16px;color:#fff;
+ background:linear-gradient(135deg,color-mix(in srgb,var(--c) 62%,var(--deep)) 0%,var(--deep) 100%);box-shadow:var(--shadow);border-bottom:5px solid var(--c)}
+.sbanner::before{content:"";position:absolute;inset:0;background:var(--art) no-repeat center/cover;opacity:.22;pointer-events:none}
+.sbanner>*{position:relative}
+.sb-ic{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:18px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28)}
+.sb-ic svg{width:36px;height:36px}
+.sb-eye{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.sbanner h2{margin:2px 0 0;font:800 clamp(34px,8vw,48px)/.95 "Barlow Condensed",sans-serif;text-transform:uppercase}
+.sb-stats{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.sb-stats span{background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:6px 10px;text-align:center;font-size:12px;line-height:1.1;text-transform:uppercase;letter-spacing:.06em}
+.sb-stats b{display:block;font:800 22px/1 "Barlow Condensed",sans-serif;letter-spacing:0}
+@media (max-width:520px){.sbanner{flex-wrap:wrap}.sb-stats{margin-left:0;width:100%;justify-content:flex-start}}
+.band{border-left-width:6px;border-radius:4px}
+/* controls */
+.controls{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:10px;box-shadow:var(--shadow)}
+.chip{border-radius:10px;font-weight:600;background:var(--surface-2)}
+.chip[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:var(--c-ink)}
+.section-title{display:flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.04em;font-size:20px;color:var(--ink);margin:26px 0 12px}
+.section-title::before{content:"";width:6px;height:22px;border-radius:3px;background:var(--c)}
+.section-title::after{content:"";flex:1;height:1px;background:var(--line)}
+/* cards */
+.list{gap:12px}
+.card{border-radius:var(--radius);box-shadow:var(--shadow);align-items:stretch;transition:transform .15s,box-shadow .15s,border-color .15s;position:relative}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(16,24,20,.12)}
+.card .stripe,.lesson-card .stripe,.guide-card .stripe{width:58px;display:grid;place-items:center;align-content:center;background:linear-gradient(180deg,var(--c),color-mix(in srgb,var(--c) 70%,#000));color:var(--c-ink)}
+.card .stripe svg{width:26px;height:26px}
+.lesson-card .stripe{background:linear-gradient(180deg,var(--c),color-mix(in srgb,var(--c) 70%,#000))}
+.card .body{padding:14px 40px 14px 14px;flex:1}
+.card::after{content:"›";position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:28px;line-height:1;color:var(--muted);opacity:.6}
+.card .kind{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:color-mix(in srgb,var(--c) 60%,var(--ink))}
+.card h3{font-size:23px;margin:3px 0 4px}
+.tag{border-radius:999px;padding:2px 9px;background:color-mix(in srgb,var(--c) 10%,var(--surface));border-color:color-mix(in srgb,var(--c) 25%,var(--line));color:var(--ink)}
+.empty{border-radius:16px}
+/* detail page */
+#sheet{background:var(--bg)}
+.sheet-bar{background:var(--deep);padding:10px 16px;box-shadow:0 2px 12px rgba(0,0,0,.2)}
+.sheet-bar,.sheet-bar span{color:#fff}
+.sheet-bar button{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22)}
+.sheet-bar .sb-mini{display:flex;align-items:center;gap:8px;margin-left:auto;text-transform:uppercase;letter-spacing:.06em;font-size:15px}
+.sheet-bar .sb-mini svg{width:20px;height:20px;color:var(--c)}
+.dhead{position:relative;overflow:hidden;border-radius:22px;padding:22px 20px 20px;margin:0 0 6px;color:#fff;
+ background:linear-gradient(135deg,color-mix(in srgb,var(--c) 62%,var(--deep)) 0%,var(--deep) 100%);box-shadow:var(--shadow);border-bottom:5px solid var(--c);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.dhead::before{content:"";position:absolute;inset:0;background:var(--art) no-repeat center/cover;opacity:.2;pointer-events:none}
+.dhead>*{position:relative}
+.dhead .eyebrow{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-bottom:6px}
+.dhead .eyebrow svg{width:18px;height:18px}
+.dhead h2{color:#fff;text-transform:uppercase}
+.fact{border-radius:999px;padding:5px 12px;box-shadow:var(--shadow);border-color:transparent}
+.block{border-radius:18px;box-shadow:var(--shadow);border-color:transparent}
+.block h3{display:flex;align-items:center;gap:8px;text-transform:uppercase;letter-spacing:.03em;font-size:19px}
+.block h3::before{content:"";width:5px;height:18px;border-radius:3px;background:var(--c)}
+.easy h3::before{background:#2E9E5B}.hard h3::before{background:#D9480F}
+.plan>li{border-radius:18px;box-shadow:var(--shadow);border-color:transparent}
+.plan summary::before{border-radius:12px;background:linear-gradient(180deg,var(--c),color-mix(in srgb,var(--c) 70%,#000))}
+.diag{border-radius:18px;box-shadow:var(--shadow)}
+.btn{border-radius:14px;padding:12px 18px}
+.btn.sport{box-shadow:0 6px 16px color-mix(in srgb,var(--c) 40%,transparent)}
+footer{padding-top:10px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card:hover{box-shadow:0 10px 28px rgba(0,0,0,.4)}}
+@media print{.dhead{box-shadow:none;border-radius:12px}.card::after{display:none}}
+</style>
 </head>
 <body>
 
 <header class="hero">
   <div class="wrap">
-    <h1>Coach’s Playbook</h1>
+    <div class="brand"><img src="icon-192.png?v=2" alt=""><h1>Coach’s Playbook</h1></div>
     <p>Lesson plans and drills for school sport, all in one place.</p>
     <label class="search">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
@@ -1641,10 +1726,53 @@ function lessonEquipment(l){
   return [...set];
 }
 
+
+/* ---------- sport themes v2 ---------- */
+const SV = b => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${b}</svg>`;
+const ICONS = {
+  cricket: SV('<path d="M18.5 2.5l3 3-2 2-3-3z"/><path d="M16.5 4.5l3 3-10 10a2 2 0 0 1-2.8 0l-.2-.2a2 2 0 0 1 0-2.8z"/><path d="M5 19l-2 2"/><circle cx="17.5" cy="17.5" r="2.5" fill="currentColor"/>'),
+  netball: SV('<circle cx="12" cy="12" r="9"/><path d="M12 3c-3 3-3 15 0 18M3.5 9h17M3.5 15h17"/>'),
+  tennis: SV('<ellipse cx="10" cy="9" rx="6" ry="6.5" transform="rotate(-35 10 9)"/><path d="M14.2 13.8L20 20"/><path d="M6.5 6.5l7 5M8 4l4 9"/><circle cx="19" cy="5" r="1.8"/>'),
+  soccer: SV('<circle cx="12" cy="12" r="9"/><path d="M12 7.5l3.8 2.8-1.5 4.4H9.7L8.2 10.3z"/><path d="M12 3v4.5M15.8 10.3l4.6-1.5M14.3 14.7l2.8 4M9.7 14.7l-2.8 4M8.2 10.3L3.6 8.8"/>'),
+  hockey: SV('<path d="M14 3l-5.5 14.5a2.5 2.5 0 0 1-4.7-.3"/><circle cx="17.5" cy="18" r="2.5"/>'),
+  rugby: SV('<ellipse cx="12" cy="12" rx="9.5" ry="5.5" transform="rotate(-40 12 12)"/><path d="M8.5 15.5l7-7M10 12l2 2M11.5 10.5l2 2"/>'),
+  athletics: SV('<circle cx="15" cy="4.5" r="2"/><path d="M13 9l-3 3 3 3-2 5M10 12l-4-1M13 9l4 2 2 3M14 15l3 2"/>'),
+  xc: SV('<path d="M2 20l6-9 4 5 3-4 7 8z"/><path d="M15 12V4l4 2-4 2"/>'),
+  physed: SV('<path d="M9 3h6l4 17H5z"/><path d="M7 11h10M6 16h12M3 20h18"/>'),
+  rainy: SV('<path d="M7 15a4.5 4.5 0 1 1 1.2-8.8A5.5 5.5 0 0 1 18.5 8 3.5 3.5 0 0 1 18 15z"/><path d="M8 18l-1 3M12 18l-1 3M16 18l-1 3"/>')
+};
+const L = 'stroke="#fff" stroke-width="3" fill="none"';
+const ARTS = {
+  cricket:`<ellipse cx="200" cy="100" rx="185" ry="92" ${L}/><ellipse cx="200" cy="100" rx="110" ry="58" ${L} stroke-dasharray="8 8"/><rect x="186" y="50" width="28" height="100" ${L}/><path d="M176 62h48M176 138h48" ${L}/><path d="M196 54v10M200 54v10M204 54v10M196 136v10M200 136v10M204 136v10" ${L}/>`,
+  netball:`<rect x="20" y="20" width="360" height="160" rx="4" ${L}/><path d="M140 20v160M260 20v160" ${L}/><circle cx="200" cy="100" r="14" ${L}/><path d="M20 50a50 50 0 0 1 0 100M380 50a50 50 0 0 0 0 100" ${L}/>`,
+  tennis:`<rect x="20" y="20" width="360" height="160" ${L}/><path d="M20 40h360M20 160h360M200 20v160M110 40v120M290 40v120M110 100h180" ${L}/><path d="M200 10v180" stroke="#fff" stroke-width="5"/>`,
+  soccer:`<rect x="20" y="20" width="360" height="160" ${L}/><path d="M200 20v160" ${L}/><circle cx="200" cy="100" r="34" ${L}/><path d="M20 55h50v90H20M380 55h-50v90h50M20 80h20v40H20M380 80h-20v40h20" ${L}/><path d="M70 82a22 22 0 0 1 0 36M330 82a22 22 0 0 0 0 36" ${L}/>`,
+  hockey:`<rect x="20" y="20" width="360" height="160" ${L}/><path d="M200 20v160M110 20v160M290 20v160" ${L}/><path d="M20 40a70 60 0 0 1 0 120M380 40a70 60 0 0 0 0 120" ${L}/><path d="M20 30a85 72 0 0 1 0 140M380 30a85 72 0 0 0 0 140" ${L} stroke-dasharray="6 8"/>`,
+  rugby:`<rect x="20" y="20" width="360" height="160" ${L}/><path d="M60 20v160M340 20v160M200 20v160M140 20v160M260 20v160" ${L}/><path d="M140 20v160M260 20v160" ${L} stroke-dasharray="8 8"/><path d="M40 70v60M40 100h20M40 70v-30M360 70v60M360 100h-20M360 70v-30" stroke="#fff" stroke-width="4"/>`,
+  athletics:`<path d="M-20 200a200 170 0 0 1 400 0" ${L}/><path d="M10 200a170 140 0 0 1 340 0" ${L}/><path d="M40 200a140 110 0 0 1 280 0" ${L}/><path d="M70 200a110 80 0 0 1 220 0" ${L}/><path d="M100 200a80 50 0 0 1 160 0" ${L}/><path d="M300 30l10 10-10 10M320 30l10 10-10 10" ${L}/>`,
+  xc:`<path d="M0 170l60-60 40 30 70-90 60 70 40-30 70 70 60-40" ${L}/><path d="M0 190c80-20 160 10 240-10s120 0 160-10" ${L} stroke-dasharray="10 10"/><path d="M170 50V20l24 8-24 8M290 110V80l24 8-24 8" ${L}/>`,
+  physed:`<path d="M40 160l20-60h10l20 60zM300 160l20-60h10l20 60z" ${L}/><ellipse cx="200" cy="150" rx="50" ry="16" ${L}/><path d="M120 40h160v60H120zM160 40v60M200 40v60M240 40v60" ${L}/><circle cx="340" cy="50" r="16" ${L}/>`,
+  rainy:`<path d="M90 90a30 30 0 1 1 10-58 40 40 0 0 1 76 10 24 24 0 0 1-4 48z" ${L}/><path d="M250 80a26 26 0 1 1 9-50 34 34 0 0 1 64 8 20 20 0 0 1-3 42z" ${L}/><path d="M100 110l-10 26M130 110l-10 26M160 110l-10 26M270 100l-8 22M300 100l-8 22" ${L}/><path d="M0 170h400M0 185h400" ${L} stroke-dasharray="40 10"/>`
+};
+const DEEP = {tennis:"#123A66"};
+function shadeHex(hex, f){ const n = parseInt(hex.slice(1),16); const m = (c, t) => Math.round(c + (t - c) * f); const r = m(n>>16, 10), g = m((n>>8)&255, 18), b = m(n&255, 16); return "#" + ((1<<24)|(r<<16)|(g<<8)|b).toString(16).slice(1); }
+const deepOf = s => DEEP[s.id] || shadeHex(s.c, .72);
+const iconOf = id => ICONS[id] || ICONS.physed;
+(function(){
+  const css = SPORTS.map(s => `.t-${s.id}{--deep:${deepOf(s)};--art:url('data:image/svg+xml,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">${ARTS[s.id] || ""}</svg>`)}')}`).join("\n");
+  const el = document.createElement("style"); el.textContent = css; document.head.appendChild(el);
+})();
+function themeHero(){
+  const s = sportOf(state.sport), hero = document.querySelector(".hero");
+  hero.className = "hero t-" + s.id; hero.setAttribute("style", styleFor(s.id));
+  const root = document.documentElement.style; root.setProperty("--c", s.c); root.setProperty("--c-ink", s.ink); root.setProperty("--deep", deepOf(s));
+  const meta = document.querySelector('meta[name="theme-color"]'); if (meta) meta.setAttribute("content", deepOf(s));
+}
+
 /* ---------- rendering ---------- */
 function renderTabs(){
   $("#tabs").innerHTML = SPORTS.map(s =>
-    `<button class="bib" role="tab" style="${styleFor(s.id)}" aria-selected="${!state.q && state.sport === s.id}" data-sport="${s.id}"><i aria-hidden="true"></i>${esc(s.name)}</button>`
+    `<button class="bib" role="tab" style="${styleFor(s.id)}" aria-selected="${!state.q && state.sport === s.id}" data-sport="${s.id}"><span class="ic" aria-hidden="true">${iconOf(s.id)}</span>${esc(s.name)}</button>`
   ).join("");
 }
 function renderQuick(){
@@ -1656,7 +1784,7 @@ function drillCard(d, withSport){
   const groups = d.groups.map(g => groupLabel(d.sport, g)).join(", ");
   const tags = (d.tags || []).slice(0, 4);
   return `<button class="card" style="${styleFor(d.sport)}" data-open="drill:${d.id}">
-    <span class="stripe" aria-hidden="true"></span>
+    <span class="stripe" aria-hidden="true">${iconOf(d.sport)}</span>
     <span class="body">
       <span class="kind">${withSport ? esc(sportOf(d.sport).name) + " drill: " : ""}${esc(d.focus || "Drill")}</span>
       <h3>${esc(d.title)}</h3>
@@ -1667,7 +1795,7 @@ function drillCard(d, withSport){
 function lessonCard(l, withSport){
   const prefix = withSport ? `${sportOf(l.sport).name}, ${groupLabel(l.sport, l.group)}. ` : "";
   return `<button class="card lesson-card" style="${styleFor(l.sport)}" data-open="lesson:${l.id}">
-    <span class="stripe" aria-hidden="true"></span>
+    <span class="stripe" aria-hidden="true">${iconOf(l.sport)}</span>
     <span class="body">
       <span class="kind">${esc(prefix + lessonLabel(l))}</span>
       <h3>${esc(l.title)}</h3>
@@ -1676,12 +1804,12 @@ function lessonCard(l, withSport){
 }
 function guideCard(g){
   return `<button class="card guide-card" style="${styleFor(g.sport)}" data-open="guide:${g.id}">
-    <span class="stripe" aria-hidden="true"></span>
+    <span class="stripe" aria-hidden="true">${iconOf(g.sport)}</span>
     <span class="body"><span class="kind">Read first</span><h3>${esc(g.title)}</h3><span class="meta">${esc(g.meta || "Rules, rotation and checklists for every net session")}</span></span></button>`;
 }
 function ideaCard(idea, i){
   return `<button class="card" style="${styleFor(idea.sport)}" data-open="idea:${i}">
-    <span class="stripe" aria-hidden="true"></span>
+    <span class="stripe" aria-hidden="true">${iconOf(idea.sport)}</span>
     <span class="body">
       <span class="kind">New idea from Claude: ${esc(sportOf(idea.sport).name)}</span>
       <h3>${esc(idea.title)}</h3>
@@ -1712,7 +1840,7 @@ function renderSport(){
     body = ds.length ? `<div class="list">${ds.map(d => drillCard(d)).join("")}</div>` : `<div class="empty">No drills for this group yet. Switch to Lesson plans, or pick another group.</div>`;
   }
   $("#main").innerHTML = `
-    <div class="band" style="${styleFor(s.id)}"><h2>${esc(s.name)}</h2><span>${nL} lessons, ${nD} drills</span></div>
+    <section class="sbanner t-${s.id}" style="${styleFor(s.id)}"><div class="sb-ic">${iconOf(s.id)}</div><div><div class="sb-eye">Lesson plans &amp; drills</div><h2>${esc(s.name)}</h2></div><div class="sb-stats"><span><b>${nL}</b>Lessons</span><span><b>${nD}</b>Drills</span><span><b>${s.groups.length}</b>Groups</span></div></section>
     <div class="controls">
       <div class="chips" role="group" aria-label="Age group">
         <button class="chip" data-group="all" aria-pressed="${state.group === "all"}">All groups</button>
@@ -1753,6 +1881,7 @@ function renderSearch(){
 }
 
 function render(){
+  themeHero();
   renderTabs();
   $("#clear").hidden = !state.q;
   state.q.trim() ? renderSearch() : renderSport();
@@ -2197,11 +2326,11 @@ function openItem(key){
   if (!item) return;
   state.open = { kind, id, title: item.title };
   const sheet = $("#sheet");
-  sheet.setAttribute("style", styleFor(item.sport));
+  sheet.setAttribute("style", styleFor(item.sport)); sheet.className = "t-" + sportOf(item.sport).id;
   sheet.innerHTML = `
-    <div class="sheet-bar"><button type="button" id="back">Back</button><span>${esc(sportOf(item.sport).name)} ${esc(label)}</span></div>
+    <div class="sheet-bar"><button type="button" id="back">‹ Back</button><span class="sb-mini">${iconOf(item.sport)}${esc(sportOf(item.sport).name)}</span></div>
     <article class="detail">
-      <h2 id="sheet-title">${esc(item.title)}</h2>
+      <header class="dhead"><div class="eyebrow">${iconOf(item.sport)}${esc(sportOf(item.sport).name)} · ${esc(label)}</div><h2 id="sheet-title">${esc(item.title)}</h2></header>
       ${body}
       <div class="actions">
         ${kind === "lesson" ? `<button class="btn alt" type="button" id="expand">Show all drill details</button>` : ""}
@@ -2234,7 +2363,7 @@ function peGroups(item){
   bar.setAttribute("role", "group");
   bar.setAttribute("aria-label", "Show progression for");
   bar.innerHTML = `<span class="gl">Show the progression for</span>` + [["all", "All groups"], ...PE_G].map(([g, l]) => `<button type="button" class="chip" data-peg="${g}">${l}</button>`).join("");
-  document.querySelector("#sheet .detail h2").after(bar);
+  document.querySelector("#sheet .dhead").after(bar);
   bar.addEventListener("click", e => {
     const b = e.target.closest("[data-peg]"); if (!b) return;
     state.peg = b.dataset.peg;
@@ -2290,7 +2419,7 @@ function printableHTML(){
 body{background:#fff;color:#14211B}:root{--bg:#fff;--surface:#fff;--surface-2:#F5F8F6;--ink:#14211B;--muted:#56655D;--line:#D5DDD8;color-scheme:light}
 @media print{body>*{display:block!important}}
 .top{background:var(--c);color:var(--c-ink);padding:10px 16px;font:700 18px/1 "Barlow Condensed",sans-serif}</style></head>
-<body style="${sheet.getAttribute("style")}"><div class="top">Coach’s Playbook</div>${clone.outerHTML}</body></html>`;
+<body class="${sheet.className}" style="${sheet.getAttribute("style")}"><div class="top">Coach’s Playbook</div>${clone.outerHTML}</body></html>`;
 }
 
 /* ---------- Claude ideas ---------- */
